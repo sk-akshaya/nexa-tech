@@ -48,3 +48,83 @@ body {
 section {
   scroll-margin-top: 70px;
 }
+
+
+
+body {
+  background-color: #ffffff;
+  color: #27272a;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  background-color: #18181b;
+  color: #ffffff;
+}
+
+.dark-mode .bg-light {
+  background-color: #27272a !important;
+}
+
+.dark-mode .card {
+  background-color: #27272a;
+  color: #ffffff;
+  border-color: #52525b;
+}
+
+.dark-mode .text-muted {
+  color: #d4d4d8 !important;
+}
+
+.dark-mode .form-control {
+  background-color: #27272a;
+  color: #ffffff;
+  border-color: #52525b;
+}
+
+.dark-mode .form-control::placeholder {
+  color: #d4d4d8;
+}
+
+body.dark-mode section {
+    background-color: #18181B;
+    color: #ffffff;
+}
+
+body.dark-mode .bg-light {
+    background-color: #27272A !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode .card {
+    background-color: #27272A;
+    color: #ffffff;
+    border-color: #52525B;
+}
+
+body.dark-mode .card-title,
+body.dark-mode .card-text,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5 {
+    color: #ffffff;
+}
+
+body.dark-mode .text-muted {
+    color: #d4d4d8 !important;
+}
+
+body.dark-mode .form-control {
+    background-color: #27272A;
+    color: #ffffff;
+    border-color: #52525B;
+}
+
+body.dark-mode .form-label {
+    color: #ffffff;
+}
+
+body.dark-mode footer {
+    background-color: #09090B !important;
+}
