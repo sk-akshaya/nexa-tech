@@ -128,3 +128,16 @@ body.dark-mode .form-label {
 body.dark-mode footer {
     background-color: #09090B !important;
 }
+
+#backToTop {
+    width: 50px;
+    height: 50px;
+    display: none;
+    z-index: 1000;
+    font-size: 24px;
+    line-height: 1;
+}
+
+#backToTop:hover {
+    background-color: var(--brand-secondary);
+}
