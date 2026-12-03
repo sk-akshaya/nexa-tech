@@ -1,0 +1,6 @@
+.hero-section {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+}
