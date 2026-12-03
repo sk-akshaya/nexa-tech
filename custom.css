@@ -1,0 +1,50 @@
+
+:root {
+  --brand-primary: #FACC15;
+  --brand-secondary: #EAB308;
+  --brand-dark: #18181B;
+  --brand-light: #FFFBEB;
+  --brand-text: #27272A;
+}
+
+body {
+  color: var(--brand-text);
+}
+
+.hero-section {
+  background: linear-gradient(
+    135deg,
+    var(--brand-dark),
+    #3F3F46
+  );
+}
+
+.hero-section h1 {
+  color: var(--brand-primary);
+}
+
+.btn-primary {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+  color: var(--brand-dark);
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-secondary);
+  border-color: var(--brand-secondary);
+  color: var(--brand-dark);
+}
+
+.feature-card {
+  border: 1px solid var(--brand-light);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--brand-primary);
+}
+
+section {
+  scroll-margin-top: 70px;
+}
